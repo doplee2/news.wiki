@@ -4,4 +4,4 @@
 | TL;DR "Too Long; Didn't Read" | "너무 길어서 읽지 않았다"||
 | Inaccurate Figures |부정확한 수치 ||
 |Preemptible | 선점 가능한 ... 양심? | |
-| tonic immobility | 긴장성 부동화 | 백상아리 코, 닭앞에 긴 선 긋기 |
+| tonic immobility | 긴장성 부동화 | 백상아리 코, 닭앞에 긴 선 긋기 / 로렌치니 기관(Lorenzini’s ampullae) |
